@@ -35,7 +35,10 @@ performance of the new system and compared the two.
 | Cooling capacity, Q̇<sub>e</sub> | 6.50 kW |
 | Evaporator temperature, T<sub>e</sub> | 5 °C |
 | Condenser temperature, T<sub>c</sub> | 50 °C |
+| Compressor inlet superheat | 0 K |
+| Condenser outlet subcooling | 0 K |
 | Compressor efficiency, η<sub>c</sub> | 0.75 |
+| Expansion valve | Isenthalpic |
 
 ## 1. R-1234yf pressure calculations {#item-1}
 
@@ -57,8 +60,8 @@ This is lower than the R-134a pressure ratio of 3.64.
 
 | T (°C) | P (bar abs) | h<sub>f</sub> (kJ/kg) | h<sub>g</sub> (kJ/kg) | s<sub>f</sub> (kJ/(kg·K)) | s<sub>g</sub> (kJ/(kg·K)) | v<sub>g</sub> (m³/kg) |
 |---|---|---|---|---|---|---|
-| 5 | 3.73 | 206.51 | 366.52 | | 1.5987 | 0.048235 |
-| 50 | 13.02 | 269.85 | 391.98 | 1.2312 | 1.6092 | |
+| 5 | 3.73 | 206.51 | 366.52 | – | 1.5987 | 0.048235 |
+| 50 | 13.02 | 269.85 | 391.98 | 1.2312 | 1.6092 | – |
 
 ### State 1: saturated vapor at 5 °C
 
@@ -126,10 +129,10 @@ state 2 is **superheated vapor**.
 | State | Phase description | P (bar abs) | T (°C) | h (kJ/kg) | s (kJ/(kg·K)) | v (m³/kg) |
 |---|---|---|---|---|---|---|
 | 1 | Saturated vapor, compressor inlet | 3.73 | 5 | 366.52 | 1.5987 | 0.048235 |
-| 2s | Two-phase mixture, x<sub>2s</sub> = 0.9722 (isentropic outlet) | 13.02 | 50 | 388.58 | 1.5987 | |
-| 2 | Superheated vapor, actual compressor outlet | 13.02 | | 395.93 | | |
-| 3 | Saturated liquid, condenser outlet | 13.02 | 50 | 269.85 | 1.2312 | |
-| 4 | Two-phase mixture, x<sub>4</sub> = 0.396 (expansion-valve outlet) | 3.73 | 5 | 269.85 | | |
+| 2s | Two-phase mixture, x<sub>2s</sub> = 0.9722 (isentropic outlet) | 13.02 | 50 | 388.58 | 1.5987 | – |
+| 2 | Superheated vapor, actual compressor outlet | 13.02 | – | 395.93 | – | – |
+| 3 | Saturated liquid, condenser outlet | 13.02 | 50 | 269.85 | 1.2312 | – |
+| 4 | Two-phase mixture, x<sub>4</sub> = 0.396 (expansion-valve outlet) | 3.73 | 5 | 269.85 | – | – |
 
 ## 3. R-1234yf performance calculations {#item-3}
 
@@ -168,7 +171,7 @@ V̇<sub>1</sub> = (0.003243 m³/s)(3600 s/h) = **11.68 m³/h**
 | Compressor pressure ratio | 3.64 | 3.49 | −4.1% |
 | Refrigeration effect (kJ/kg) | 129.20 | 96.67 | −25.2% |
 | Refrigerant mass flow rate (kg/s) | 0.05031 | 0.06724 | +33.7% |
-| Compressor discharge enthalpy (kJ/kg) | 286.22 | 395.93 | |
+| Compressor discharge enthalpy (kJ/kg) | 286.22 | 395.93 | – |
 | Compressor power (kW) | 1.79 | 1.98 | +10.6% |
 | Cooling COP | 3.63 | 3.28 | −9.6% |
 | Condenser heat rejection (kW) | 8.29 | 8.48 | +2.3% |
@@ -189,9 +192,9 @@ use different reference points for enthalpy.
 4. **Compressor power** goes up 10.6%, from 1.79 kW to 1.98 kW.
 5. **COP** goes down 9.6%, from 3.63 to 3.28.
 6. **Condenser heat rejection** goes up 2.3%, from 8.29 kW to 8.48 kW.
-7. **Pressures:** the evaporator pressure goes up 0.10 bar (3.626 to 3.73 bar absolute) and the
-   condenser pressure goes down 0.17 bar (13.189 to 13.02 bar absolute), so the pressure ratio
-   drops from 3.64 to 3.49.
+7. **Pressures:** the evaporator pressure goes up 0.10 bar, or 2.9% (3.626 to 3.73 bar absolute),
+   and the condenser pressure goes down 0.17 bar, or 1.3% (13.189 to 13.02 bar absolute), so the
+   pressure ratio drops 4.1%, from 3.64 to 3.49.
 8. **Why parts need to change:** R-1234yf carries less heat per kilogram, so the system has to
    move more refrigerant to get the same 6.50 kW of cooling. The compressor needs about 15% more
    displacement and more power, and the expansion valve has to pass about 34% more mass flow
