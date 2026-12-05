@@ -36,7 +36,7 @@ scientific computing, looking for research and internship opportunities.
 - **Automobile Air-Conditioning System (MAE 2210)**:  
   *R-134a baseline and conversion to R-1234yf*  
   - Determined the R-1234yf cycle states and performance from property tables  
-  - Found 33.6% more mass flow, 14.6% more compressor displacement and a 9.5% lower COP for the same 6.50 kW of cooling  
+  - Found 33.7% more mass flow, about 15% more compressor displacement and a 9.6% lower COP for the same 6.50 kW of cooling  
 - **Sustainable City Design, Aquinas Institute Capstone**:  
   *A sustainable city with geothermal, solar and wind energy systems*  
   - Made architectural sketches and three physical models  
