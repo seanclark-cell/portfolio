@@ -93,8 +93,8 @@ x<sub>4</sub> = (63.34 kJ/kg) / (160.01 kJ/kg) = **0.396**
 s<sub>2s</sub> = s<sub>1</sub> = 1.5987 kJ/(kg·K), P<sub>2s</sub> = P<sub>2</sub> = 13.02 bar absolute
 
 **Check the region:** at 13.02 bar (50 °C), s<sub>g</sub> = 1.6092 kJ/(kg·K). Since
-s<sub>2s</sub> = 1.5987 kJ/(kg·K) is less than s<sub>g</sub>, state 2s is **inside the saturation
-dome**, not in the superheated region. So the superheated table is not used, and h<sub>2s</sub> is
+s<sub>2s</sub> = 1.5987 kJ/(kg·K) is less than s<sub>g</sub>, state 2s is inside the saturation
+dome, not in the superheated region. So the superheated table is not used, and h<sub>2s</sub> is
 found by interpolating between saturated liquid and saturated vapor at 50 °C.
 
 Step 1, find the quality from entropy:
