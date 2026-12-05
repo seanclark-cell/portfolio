@@ -18,17 +18,6 @@ system has to give the same cooling capacity at the same evaporator temperature.
 R-134a baseline and the R-1234yf property tables, I found the operating conditions and
 performance of the new system and compared the two.
 
-**Where each required item is on this page:**
-
-1. [R-1234yf pressure calculations](#item-1)
-2. [R-1234yf state table](#item-2)
-3. [Mass flow, compressor power, COP, condenser heat rejection and inlet volume flow](#item-3)
-4. [Comparison table, R-134a and R-1234yf](#item-4)
-5. [Engineering discussion of the conversion](#item-5)
-
-All pressures are absolute (bar absolute). All R-1234yf properties come from the R-1234yf
-tables only.
-
 ## Assumptions
 
 - Steady-state operation.
