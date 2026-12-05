@@ -5,6 +5,8 @@ title: Home
 
 ## About me
 
-[A sentence or two about what you study and what you like working on.] [One more
-sentence about what you are looking for: an internship, a research group, a team
-to build things with.]
+I am a mechanical engineering student at Cornell University (Class of 2029) and a Naval ROTC
+midshipman. I like working on thermodynamics, energy systems and scientific computing, and I
+spent summer 2026 at the Laboratory for Laser Energetics building a fusion reactivity module
+for the open-source PlasmaPy library. I am looking for research groups, internships and project
+teams where I can apply thermal-fluid analysis and Python to real engineering problems.

@@ -11,50 +11,66 @@ permalink: /cv/
 ---
 
 ## Objective
-One or two sentences: what you are studying, and what you are looking for next.
+Mechanical engineering student at Cornell interested in thermodynamics, energy systems and
+scientific computing, looking for research and internship opportunities.
 
 ---
 
 ## Education
-- **Cornell University**  
-  *Bachelor of Science in Mechanical and Aerospace Engineering*  
-  Graduation: Month, Year
+- **Cornell University, College of Engineering**  
+  *Bachelor of Science in Mechanical Engineering*  
+  Graduation: May, 2029  
+  Relevant courses: Statics and Mechanics of Solids, Thermodynamics, Differential Equations,
+  Electromagnetism, Multivariable Calculus for Engineers
 
 ---
 
 ## Skills
-- **Software:** Autodesk Fusion 360, SolidWorks, ANSYS  
-- **Programming:** Python, MATLAB  
-- **Tools:** 3D Printing, Laser Cutting  
+- **Software:** AutoCAD  
+- **Programming:** Python, NumPy, SciPy, AstroPy, PlasmaPy, Pytest, Jupyter  
+- **Tools:** Git, GitHub, GitHub Actions CI, Sphinx documentation  
 
 ---
 
 ## Projects
-- **Project title**:  
-  *One line about what it was*  
-  - What you did  
-  - What came of it  
+- **Automobile Air-Conditioning System (MAE 2210)**:  
+  *R-134a baseline and conversion to R-1234yf*  
+  - Determined the R-1234yf cycle states and performance from property tables  
+  - Found 33.6% more mass flow, 14.6% more compressor displacement and a 9.5% lower COP for the same 6.50 kW of cooling  
+- **Sustainable City Design, Aquinas Institute Capstone**:  
+  *A sustainable city with geothermal, solar and wind energy systems*  
+  - Made architectural sketches and three physical models  
+  - Received the top evaluation for innovation and feasibility from a 10-member board  
 
 ---
 
 ## Work Experience
-- **Company name, Intern**  
-  Month, Year to Month, Year  
-  - What you worked on  
-  - What came of it  
+- **Laboratory for Laser Energetics, Undergraduate Research Intern**  
+  June, 2026 to July, 2026  
+  - Built a fusion cross-section and reactivity module for PlasmaPy covering nine thermonuclear reactions (Bosch-Hale fits, ENDF/B data)  
+  - Contributed the module, with a pytest suite validated against published reference tables, and a fuel-selection Jupyter notebook to PlasmaPy's public GitHub repository  
+- **YMCA, Lifeguard**  
+  June, 2025 to August, 2025  
+  - Ensured swimmer safety and performed regular water-quality checks  
 
 ---
 
 ## Achievements & Certifications
-- Certification, issuing organization, year  
+- Naval ROTC Four-Year National Scholarship, United States Navy  
+- Civic Ambassador Award, New York State Attorney General  
+- Robert B. Wegman Leadership Award, Aquinas Institute  
+- AP Scholar with Distinction, College Board  
+- American Red Cross Lifeguard, AED and CPR certifications  
 
 ---
 
 ## Extracurricular Activities
-- Member of a club or project team  
+- Naval Reserve Officer Training Corps, Cornell University, Midshipman and Squad Leader  
+- Cornell Men's Club Swim Team  
+- Cornell NICE (Nuclear is Clean Energy)  
+- Foodlink, Volunteer  
 
 ---
 
 ## References
 Available upon request.
-
